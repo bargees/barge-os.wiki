@@ -13,3 +13,14 @@
 ```
 
 See also https://github.com/ailispaw/swarm-barge.
+
+## `--userns-remap=default` on Barge
+
+```bash
+[bargee@barge ~]$ sudo -i
+[root@barge ~]# pkg install shadow
+[root@barge ~]# echo "dockremap:100000:65536" > /etc/subuid
+[root@barge ~]# echo "dockremap:100000:65536" > /etc/subgid
+[root@barge ~]# echo 'DOCKER_EXTRA_ARGS="--userland-proxy=false --userns-remap=default"' >> /etc/default/docker
+[root@barge ~]# /etc/init.d/docker restart v1.11.2
+```
