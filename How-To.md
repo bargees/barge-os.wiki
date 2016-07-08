@@ -24,3 +24,26 @@ See also https://github.com/ailispaw/swarm-barge.
 [root@barge ~]# echo 'DOCKER_EXTRA_ARGS="--userland-proxy=false --userns-remap=default"' >> /etc/default/docker
 [root@barge ~]# /etc/init.d/docker restart v1.11.2
 ```
+
+## Set Timezone
+
+```bash
+[root@barge-test ~]# date
+Fri Jul  8 20:51:36 UTC 2016
+[bargee@barge ~]$ sudo pkg install tzdata
+[bargee@barge ~]$ echo 'Europe/Paris' | sudo tee /etc/timezone
+Europe/Paris
+[bargee@barge ~]$ sudo cp -L /usr/share/zoneinfo/Europe/Paris /etc/localtime
+[bargee@barge ~]$ date
+Fri Jul  8 22:51:58 CEST 2016
+```
+
+To set back to `UTC`,
+
+```bash
+[bargee@barge ~]$ echo 'Etc/UTC' | sudo tee /etc/timezone
+Etc/UTC
+[bargee@barge ~]$ sudo ln -sf /usr/share/zoneinfo/Etc/UTC /etc/localtime
+[bargee@barge ~]$ date
+Fri Jul  8 20:52:19 UTC 2016
+```
