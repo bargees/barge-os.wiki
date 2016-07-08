@@ -1,4 +1,4 @@
 Welcome to the barge-os wiki!
 
-[[How To]]
-[[Use Case]]
+## [[How To]]
+## [[Use Case]]
