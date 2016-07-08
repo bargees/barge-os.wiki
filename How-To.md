@@ -49,3 +49,48 @@ Etc/UTC
 [bargee@barge ~]$ date
 Fri Jul  8 20:52:19 UTC 2016
 ```
+
+## Set Locale
+
+```bash
+[bargee@barge ~]$ locale
+LANG=
+LC_CTYPE="POSIX"
+LC_NUMERIC="POSIX"
+LC_TIME="POSIX"
+LC_COLLATE="POSIX"
+LC_MONETARY="POSIX"
+LC_MESSAGES="POSIX"
+LC_PAPER="POSIX"
+LC_NAME="POSIX"
+LC_ADDRESS="POSIX"
+LC_TELEPHONE="POSIX"
+LC_MEASUREMENT="POSIX"
+LC_IDENTIFICATION="POSIX"
+LC_ALL=
+[bargee@barge ~]$ sudo pkg install locales
+[bargee@barge ~]$ sudo localedef -i ja_JP -f UTF-8 ja_JP.UTF-8
+[bargee@barge ~]$ locale -a
+C
+C.UTF-8
+POSIX
+ja_JP.utf8
+[bargee@barge ~]$ export LANG=ja_JP.UTF-8
+[bargee@barge ~]$ locale
+LANG=ja_JP.UTF-8
+LC_CTYPE="ja_JP.UTF-8"
+LC_NUMERIC="ja_JP.UTF-8"
+LC_TIME="ja_JP.UTF-8"
+LC_COLLATE="ja_JP.UTF-8"
+LC_MONETARY="ja_JP.UTF-8"
+LC_MESSAGES="ja_JP.UTF-8"
+LC_PAPER="ja_JP.UTF-8"
+LC_NAME="ja_JP.UTF-8"
+LC_ADDRESS="ja_JP.UTF-8"
+LC_TELEPHONE="ja_JP.UTF-8"
+LC_MEASUREMENT="ja_JP.UTF-8"
+LC_IDENTIFICATION="ja_JP.UTF-8"
+LC_ALL=
+```
+
+> You can find your locale combination at `/usr/share/i18n` after installing `locales` package.
