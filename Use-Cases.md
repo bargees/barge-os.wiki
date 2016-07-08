@@ -1,5 +1,3 @@
-## Use Cases
-
 - [A Rapid Development Environment of WordPress](https://github.com/wckr/wocker)  
   It uses Barge's patched VBoxSF which syncs files correctly and transfers faster.
 - [Unified Development Runtime Environment](https://github.com/aberresch/udre)  
