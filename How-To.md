@@ -38,6 +38,8 @@ Europe/Paris
 Fri Jul  8 22:51:58 CEST 2016
 ```
 
+You can find your timezone at `/usr/share/zoneinfo` after installing `tzdata` package.
+
 To set back to `UTC`,
 
 ```bash
