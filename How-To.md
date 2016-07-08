@@ -1,6 +1,6 @@
 ## Swarm mode on Barge
 
-#```bash
+```bash
 [bargee@node-01 ~]$ sudo /etc/init.d/docker restart v1.12.0-rc2
 [bargee@node-01 ~]$ docker swarm init --listen-addr "<manager-ip-address>:2377"
 ```
