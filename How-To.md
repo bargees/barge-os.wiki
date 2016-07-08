@@ -28,7 +28,7 @@ See also https://github.com/ailispaw/swarm-barge.
 ## Set Timezone
 
 ```bash
-[root@barge-test ~]# date
+[bargee@barge ~]$ date
 Fri Jul  8 20:51:36 UTC 2016
 [bargee@barge ~]$ sudo pkg install tzdata
 [bargee@barge ~]$ echo 'Europe/Paris' | sudo tee /etc/timezone
