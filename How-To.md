@@ -1,4 +1,4 @@
-## Swarm mode
+### Swarm mode
 
 ```bash
 [bargee@node-01 ~]$ sudo /etc/init.d/docker restart v1.12.0-rc3
@@ -14,7 +14,7 @@
 
 See also https://github.com/ailispaw/swarm-barge.
 
-## `--userns-remap=default`
+### `--userns-remap=default`
 
 ```bash
 [bargee@barge ~]$ sudo -i
@@ -25,7 +25,7 @@ See also https://github.com/ailispaw/swarm-barge.
 [root@barge ~]# /etc/init.d/docker restart v1.11.2
 ```
 
-## Set Timezone
+### Set Timezone
 
 ```bash
 [bargee@barge ~]$ date
@@ -50,7 +50,7 @@ Etc/UTC
 Fri Jul  8 20:52:19 UTC 2016
 ```
 
-## Set Locale
+### Set Locale
 
 ```bash
 [bargee@barge ~]$ locale
