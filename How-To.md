@@ -1,4 +1,4 @@
-## Swarm mode on Barge
+## Swarm mode
 
 ```bash
 [bargee@node-01 ~]$ sudo /etc/init.d/docker restart v1.12.0-rc3
@@ -14,7 +14,7 @@
 
 See also https://github.com/ailispaw/swarm-barge.
 
-## `--userns-remap=default` on Barge
+## `--userns-remap=default`
 
 ```bash
 [bargee@barge ~]$ sudo -i
